@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HAMONITE — Forgeron-Coutelier &amp; Ferronnerie d'Art à Annecy</title>
+  <meta name="description" content="Atelier artisanal de coutellerie sur mesure, trempe sélective hamon, ferronnerie d'art et stages d'initiation à la forge à Annecy (Haute-Savoie).">
+  <meta name="theme-color" content="#0E0E10">
+
+  <!-- Favicon minimaliste -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230E0E10'/%3E%3Cpath d='M16 48L48 16' stroke='%23F2EFE9' stroke-width='3'/%3E%3Cpath d='M22 44C27 38 31 40 36 34C40 29 43 29 46 23' stroke='%23D96B27' stroke-width='2' fill='none'/%3E%3C/svg%3E">
+
+  <!-- Google Fonts : Cormorant Garamond + Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenu-principal">Aller au contenu principal</a>
+
+  <!-- =====================================================================
+       1. HEADER STICKY
+       ===================================================================== -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#accueil" class="brand" aria-label="Hamonite — Retour en haut de page">
+        <span class="brand-name">HAMONITE</span>
+        <span class="brand-sub">Annecy</span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Navigation principale">
+        <ul class="nav-list">
+          <li><a href="#savoir-faire" class="nav-link">Savoir-faire</a></li>
+          <li><a href="#realisations" class="nav-link">Réalisations</a></li>
+          <li><a href="#atelier" class="nav-link">L'Atelier</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <a href="#contact" class="btn btn-primary nav-cta">Demander un devis</a>
+      </nav>
+
+      <button
+        class="burger-btn"
+        id="burger-btn"
+        type="button"
+        aria-label="Ouvrir le menu de navigation"
+        aria-expanded="false"
+        aria-controls="main-nav"
+      >
+        <span class="burger-line"></span>
+        <span class="burger-line"></span>
+        <span class="burger-line"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="contenu-principal">
+    <!-- ===================================================================
+         2. HERO PLEIN ÉCRAN
+         =================================================================== -->
+    <section class="hero" id="accueil" aria-labelledby="hero-title">
+      <div class="hero-media" aria-hidden="true">
+        <img
+          src="./assets/images/hero-forge.jpg"
+          alt=""
+          class="hero-img"
+          fetchpriority="high"
+        >
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="container hero-content">
+        <p class="eyebrow">Forge &amp; Coutellerie — Annecy</p>
+
+        <h1 class="hero-title" id="hero-title">
+          Forgé au feu.<br>
+          <em>Fait pour durer.</em>
+        </h1>
+
+        <p class="hero-lead">
+          Atelier de coutellerie sur mesure et de ferronnerie d'art à Annecy.
+          Lames carbone à trempe sélective <em>hamon</em>, mobilier acier et stages d'une journée à l'enclume.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary btn-lg">Demander un devis</a>
+          <a href="#realisations" class="btn btn-secondary btn-lg">Voir les réalisations</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         3. SAVOIR-FAIRE & TARIFS (PRÉSENTATION ÉDITORIALE EN 3 RANGÉES)
+         =================================================================== -->
+    <section class="section section-bordered" id="savoir-faire" aria-labelledby="savoir-faire-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">Savoir-faire &amp; Tarifs</p>
+          <h2 class="section-title" id="savoir-faire-title">Ce qui sort de la forge</h2>
+        </div>
+
+        <div class="services-grid">
+          <!-- Rangée 01 -->
+          <article class="service-row reveal">
+            <span class="service-num" aria-hidden="true">01</span>
+
+            <div class="service-body">
+              <h3 class="service-title">Coutellerie sur mesure</h3>
+              <p class="service-desc">
+                Couteaux de cuisine d'inspiration japonaise, pliants et pièces de table forgés à la main, équilibrés avec soin et affûtés sur pierres naturelles.
+              </p>
+              <p class="service-specs">
+                Aciers carbone C130, 135Cr3 &amp; damas feuilleté · Trempe sélective à l'argile (<em>hamon</em>) · Manches en noyer local, cormier ou chêne fumé
+              </p>
+            </div>
+
+            <div class="service-aside">
+              <span class="service-price">À partir de 240 €</span>
+              <a href="#contact" class="service-link" data-project="Coutellerie sur mesure">
+                Demander un devis <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Rangée 02 -->
+          <article class="service-row reveal">
+            <span class="service-num" aria-hidden="true">02</span>
+
+            <div class="service-body">
+              <h3 class="service-title">Ferronnerie d'art &amp; Mobilier</h3>
+              <p class="service-desc">
+                Ouvrages architecturaux et mobilier contemporain sur mesure, mariant l'acier brut martelé à chaud aux bois massifs de Savoie.
+              </p>
+              <p class="service-specs">
+                Garde-corps, grilles, verrières &amp; luminaires · Tables basses et consoles acier &amp; chêne · Relevé de cotes et pose autour d'Annecy
+              </p>
+            </div>
+
+            <div class="service-aside">
+              <span class="service-price">Sur devis</span>
+              <a href="#contact" class="service-link" data-project="Ferronnerie d'art & Mobilier">
+                Demander un devis <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Rangée 03 -->
+          <article class="service-row reveal">
+            <span class="service-num" aria-hidden="true">03</span>
+
+            <div class="service-body">
+              <h3 class="service-title">Stages d'initiation à la forge</h3>
+              <p class="service-desc">
+                Une journée complète au foyer pour découvrir le travail de l'acier chaud, façonner votre propre couteau de A à Z et repartir avec le soir même.
+              </p>
+              <p class="service-specs">
+                2 participants maximum par session · Forgeage, trempe, montage du manche &amp; affûtage · Équipements et repas à l'atelier inclus
+              </p>
+            </div>
+
+            <div class="service-aside">
+              <span class="service-price">190 € <small>/ journée</small></span>
+              <a href="#contact" class="service-link" data-project="Stage d'initiation à la forge">
+                Réserver une date <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         4. GALERIE / RÉALISATIONS (GRILLE ÉDITORIALE 2 COLONNES PLEIN BORD)
+         =================================================================== -->
+    <section class="section section-bordered" id="realisations" aria-labelledby="realisations-title">
+      <div class="container">
+        <div class="section-header section-header-split reveal">
+          <div>
+            <p class="eyebrow">Pièces choisies</p>
+            <h2 class="section-title" id="realisations-title">Réalisations récentes</h2>
+          </div>
+          <p class="section-subtitle">
+            Ouvrages réalisés à la commande ces derniers mois. Cliquez sur une photographie pour l'afficher en grand format.
+          </p>
+        </div>
+
+        <!-- Barre de filtres minimalistes (sans boutons pilules) -->
+        <div class="gallery-filters reveal" role="group" aria-label="Filtrer les réalisations par discipline">
+          <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">
+            Tout
+          </button>
+          <button type="button" class="filter-btn" data-filter="coutellerie" aria-pressed="false">
+            Coutellerie
+          </button>
+          <button type="button" class="filter-btn" data-filter="ferronnerie" aria-pressed="false">
+            Ferronnerie &amp; Mobilier
+          </button>
+        </div>
+
+        <div class="gallery-grid" id="gallery-grid" data-active-filter="all">
+          <!-- Pièce 1 (vedette pleine largeur lorsque le filtre « Tout » est actif) -->
+          <figure class="gallery-item reveal" data-category="coutellerie">
+            <button
+              type="button"
+              class="gallery-trigger"
+              data-src="./assets/images/realisation-gyuto.jpg"
+              data-title="Couteau de chef Gyuto 21 cm"
+              data-caption="Lame intégrale forgée main en acier feuilleté carbone, poinçon frappé à chaud et manche en chêne échauffé stabilisé."
+              aria-label="Agrandir la photo : Couteau de chef Gyuto 21 cm"
+            >
+              <span class="gallery-img-wrap">
+                <img
+                  src="./assets/images/realisation-gyuto.jpg"
+                  alt="Couteau de chef Gyuto 21 cm forgé main posé sur une planche en noyer"
+                  loading="lazy"
+                >
+              </span>
+              <figcaption class="gallery-caption">
+                <h3 class="gallery-title">Couteau de chef Gyuto 21 cm</h3>
+                <p class="gallery-desc">Acier feuilleté carbone, mitre intégrale &amp; chêne échauffé</p>
+              </figcaption>
+            </button>
+          </figure>
+
+          <!-- Pièce 2 -->
+          <figure class="gallery-item reveal" data-category="coutellerie">
+            <button
+              type="button"
+              class="gallery-trigger"
+              data-src="./assets/images/realisation-utilitaire.jpg"
+              data-title="Utilitaire d'office « Semnoz » 15 cm"
+              data-caption="Dos brut de forge conservant la trace du marteau, ligne ondoyante révélée à l'acide doux, virole laiton patiné et loupe de noyer."
+              aria-label="Agrandir la photo : Utilitaire d'office Semnoz 15 cm"
+            >
+              <span class="gallery-img-wrap">
+                <img
+                  src="./assets/images/realisation-utilitaire.jpg"
+                  alt="Lame artisanale brut de forge avec ligne ondoyante, virole en laiton et manche en noyer"
+                  loading="lazy"
+                >
+              </span>
+              <figcaption class="gallery-caption">
+                <h3 class="gallery-title">Utilitaire d'office « Semnoz » 15 cm</h3>
+                <p class="gallery-desc">Brut de forge, virole laiton vieilli &amp; loupe de noyer</p>
+              </figcaption>
+            </button>
+          </figure>
+
+          <!-- Pièce 3 -->
+          <figure class="gallery-item reveal" data-category="coutellerie">
+            <button
+              type="button"
+              class="gallery-trigger"
+              data-src="./assets/images/realisation-pliant.jpg"
+              data-title="Couteaux pliants « Aravis »"
+              data-caption="Mécanisme à cran forcé ajusté à la lime, lames en damas carbone 180 couches, mitres ciselées au burin et bois stabilisé."
+              aria-label="Agrandir la photo : Couteaux pliants Aravis"
+            >
+              <span class="gallery-img-wrap">
+                <img
+                  src="./assets/images/realisation-pliant.jpg"
+                  alt="Couteaux pliants artisanaux en acier damas et mitres gravées posés sur bois brûlé"
+                  loading="lazy"
+                >
+              </span>
+              <figcaption class="gallery-caption">
+                <h3 class="gallery-title">Couteau pliant « Aravis »</h3>
+                <p class="gallery-desc">Damas 180 couches, cran forcé &amp; mitres ciselées main</p>
+              </figcaption>
+            </button>
+          </figure>
+
+          <!-- Pièce 4 -->
+          <figure class="gallery-item reveal" data-category="coutellerie">
+            <button
+              type="button"
+              class="gallery-trigger"
+              data-src="./assets/images/realisation-couperet.jpg"
+              data-title="Couperet rustique « Brut d'Enclume »"
+              data-caption="Forgé au marteau-pilon dans un plat d'acier carbone C130, trempe différentielle à l'argile, bélière forgée et côtes en noyer."
+              aria-label="Agrandir la photo : Couperet rustique Brut d'Enclume"
+            >
+              <span class="gallery-img-wrap">
+                <img
+                  src="./assets/images/realisation-couperet.jpg"
+                  alt="Couperet artisanal brut de forge avec manche en noyer et rivets laiton sur roche"
+                  loading="lazy"
+                >
+              </span>
+              <figcaption class="gallery-caption">
+                <h3 class="gallery-title">Couperet « Brut d'Enclume »</h3>
+                <p class="gallery-desc">Acier C130 forgé au pilon, trempe sélective &amp; noyer</p>
+              </figcaption>
+            </button>
+          </figure>
+
+          <!-- Pièce 5 -->
+          <figure class="gallery-item reveal" data-category="ferronnerie">
+            <button
+              type="button"
+              class="gallery-trigger"
+              data-src="./assets/images/realisation-mobilier.jpg"
+              data-title="Table basse &amp; desserte chêne, acier et laiton"
+              data-caption="Pièce réalisée sur mesure pour un salon annécien : plateau coffre en chêne teinté brou de noix, structure acier brossé et bagues laiton."
+              aria-label="Agrandir la photo : Table basse et desserte chêne, acier et laiton"
+            >
+              <span class="gallery-img-wrap">
+                <img
+                  src="./assets/images/realisation-mobilier.jpg"
+                  alt="Table basse et desserte sur mesure alliant bois massif sombre, structure acier et raccords laiton"
+                  loading="lazy"
+                >
+              </span>
+              <figcaption class="gallery-caption">
+                <h3 class="gallery-title">Table basse acier, laiton &amp; chêne</h3>
+                <p class="gallery-desc">Chêne teinté brou de noix &amp; piètement métallique assemblé</p>
+              </figcaption>
+            </button>
+          </figure>
+
+          <!-- Pièce 6 -->
+          <figure class="gallery-item reveal" data-category="ferronnerie">
+            <button
+              type="button"
+              class="gallery-trigger"
+              data-src="./assets/images/realisation-ferronnerie.jpg"
+              data-title="Grille d'imposte &amp; volutes forgées"
+              data-caption="Ferronnerie réalisée pour une maison du vieil Annecy : fers pleins étirés sur la bigorne, assemblés à chaud et protégés à la cire d'abeille."
+              aria-label="Agrandir la photo : Grille d'imposte et volutes en fer forgé"
+            >
+              <span class="gallery-img-wrap">
+                <img
+                  src="./assets/images/realisation-ferronnerie.jpg"
+                  alt="Détail d'une grille en fer forgé artisanal avec volutes et entrelacs patinés"
+                  loading="lazy"
+                >
+              </span>
+              <figcaption class="gallery-caption">
+                <h3 class="gallery-title">Grille d'imposte &amp; entrelacs</h3>
+                <p class="gallery-desc">Fer plein étiré à chaud sur la bigorne &amp; patine graphite</p>
+              </figcaption>
+            </button>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         5. L'ATELIER & AVIS CLIENTS
+         =================================================================== -->
+    <section class="section section-bordered" id="atelier" aria-labelledby="atelier-title">
+      <div class="container">
+        <div class="section-header section-header-centered reveal">
+          <p class="eyebrow">L'Atelier</p>
+          <h2 class="section-title" id="atelier-title">De Thiers aux rives du Thiou</h2>
+          <!-- Unique motif signature discret centré : ligne de trempe hamon (96 px) -->
+          <div class="hamon-motif" aria-hidden="true">
+            <svg viewBox="0 0 100 12" width="96" height="12" fill="none">
+              <path d="M0 7.5C14 7.5 20 2.5 33 6.5C46 10.5 54 2 68 6C82 10 89 3.5 100 5.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+            </svg>
+          </div>
+        </div>
+
+        <div class="atelier-layout">
+          <figure class="atelier-visual reveal">
+            <div class="atelier-img-frame">
+              <img
+                src="./assets/images/atelier-artisan.jpg"
+                alt="Julien Moreau, forgeron-coutelier à Annecy, travaillant une barre d'acier rouge à l'enclume"
+                loading="lazy"
+              >
+            </div>
+            <figcaption class="atelier-caption">
+              Julien Moreau à l'enclume — Atelier de Cran-Gevrier, Annecy.
+            </figcaption>
+          </figure>
+
+          <div class="atelier-story reveal">
+            <p class="atelier-text">
+              Formé dans le bassin coutelier de Thiers puis auprès d'artisans forgerons à Sakai, au Japon, <strong>Julien Moreau</strong> a installé son atelier à Annecy dans une ancienne chaudronnerie réhabilitée de Cran-Gevrier.
+            </p>
+            <p class="atelier-text">
+              Le nom <em>Hamonite</em> fait référence au <strong>hamon</strong> : cette ligne de trempe ondoyante obtenue en enduisant le dos de la lame d'un mélange d'argile réfractaire, de charbon de bois et de grès avant la plongée au feu. Ce traitement thermique sélectif donne un tranchant très dur qui tient la coupe longtemps, tout en conservant un corps de lame souple et résistant aux chocs.
+            </p>
+            <p class="atelier-text">
+              Chaque couteau et chaque ouvrage de ferronnerie sont forgés ici à l'unité, sans découpe laser ni sous-traitance, entre l'enclume de 180 kg, le marteau-pilon et l'établi.
+            </p>
+          </div>
+        </div>
+
+        <!-- Témoignages nus séparés par des filets fins -->
+        <div class="testimonials-block">
+          <p class="eyebrow reveal">Retours d'atelier</p>
+
+          <div class="testimonials-grid">
+            <blockquote class="testimonial-item reveal">
+              <p class="testimonial-quote">
+                « J'utilise mon Gyuto tous les jours en cuisine depuis six mois : l'équilibre en main est très naturel et le fil tient longtemps entre deux passages sur la pierre. On sent immédiatement la différence avec un couteau industriel. »
+              </p>
+              <footer class="testimonial-author">
+                <span class="author-name">Marc D.</span>
+                <span class="author-context">Couteau Gyuto 21 cm — Annecy</span>
+              </footer>
+            </blockquote>
+
+            <blockquote class="testimonial-item reveal">
+              <p class="testimonial-quote">
+                « Très belle journée passée à la forge : Julien explique chaque geste calmement et laisse vraiment faire du début à la fin. Je suis repartie le soir avec un couteau d'office dont je me sers tous les jours. »
+              </p>
+              <footer class="testimonial-author">
+                <span class="author-name">Claire V.</span>
+                <span class="author-context">Stage d'initiation — Chambéry</span>
+              </footer>
+            </blockquote>
+
+            <blockquote class="testimonial-item reveal">
+              <p class="testimonial-quote">
+                « Julien a fabriqué et posé le garde-corps de notre escalier ainsi qu'une table basse en chêne et acier ciré. Cotes impeccables, délais tenus et finitions très propres. »
+              </p>
+              <footer class="testimonial-author">
+                <span class="author-name">Antoine &amp; Sophie R.</span>
+                <span class="author-context">Garde-corps &amp; mobilier — Annecy-le-Vieux</span>
+              </footer>
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         6. CONTACT & HORAIRES (SANS BOÎTES GRISES NI ICÔNES)
+         =================================================================== -->
+    <section class="section section-bordered" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact-grid">
+          <!-- Coordonnées posées directement sur le fond -->
+          <aside class="contact-info reveal" aria-label="Coordonnées et horaires de l'atelier">
+            <p class="eyebrow">Contact &amp; Accès</p>
+            <h2 class="section-title" id="contact-title">Passer à l'atelier ou demander un devis</h2>
+            <p class="contact-intro">
+              L'atelier reçoit uniquement sur rendez-vous. Pour une lame sur mesure, un ouvrage de ferronnerie ou une date de stage, comptez une réponse sous 48 h ouvrées.
+            </p>
+
+            <dl class="info-list">
+              <div class="info-row">
+                <dt class="info-label">Adresse</dt>
+                <dd class="info-value">
+                  14 Passage des Forgerons, Cran-Gevrier<br>
+                  74000 Annecy
+                </dd>
+              </div>
+
+              <div class="info-row">
+                <dt class="info-label">Contact direct</dt>
+                <dd class="info-value">
+                  <a href="tel:+33450458219">04 50 45 82 19</a><br>
+                  <a href="mailto:contact@hamonite-forge.fr">contact@hamonite-forge.fr</a>
+                </dd>
+              </div>
+
+              <div class="info-row">
+                <dt class="info-label">Horaires</dt>
+                <dd class="info-value">
+                  <ul class="hours-list">
+                    <li><span>Mardi – Vendredi</span><span>09h00 – 12h30 · 14h00 – 18h30</span></li>
+                    <li><span>Samedi <em>(stages &amp; RDV)</em></span><span>09h00 – 17h30</span></li>
+                    <li><span>Dimanche – Lundi</span><span>Fermé</span></li>
+                  </ul>
+                </dd>
+              </div>
+            </dl>
+
+            <a
+              href="https://www.google.com/maps/search/?api=1&amp;query=Cran-Gevrier+74000+Annecy"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="itinerary-link"
+            >
+              Voir l'itinéraire sur Google Maps <span aria-hidden="true">↗</span>
+            </a>
+          </aside>
+
+          <!-- Formulaire minimaliste à angles francs -->
+          <div class="contact-form-area reveal">
+            <form class="contact-form" id="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="nom">Nom <span class="req" aria-hidden="true">*</span></label>
+                  <input
+                    type="text"
+                    id="nom"
+                    name="nom"
+                    autocomplete="name"
+                    placeholder="Camille Laurent"
+                    required
+                  >
+                  <p class="field-error" id="error-nom" role="alert" aria-live="polite"></p>
+                </div>
+
+                <div class="form-field">
+                  <label for="email">E-mail <span class="req" aria-hidden="true">*</span></label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    autocomplete="email"
+                    placeholder="camille.laurent@exemple.fr"
+                    required
+                  >
+                  <p class="field-error" id="error-email" role="alert" aria-live="polite"></p>
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="projet">Projet <span class="req" aria-hidden="true">*</span></label>
+                <div class="select-wrap">
+                  <select id="projet" name="projet" required>
+                    <option value="" disabled selected>Choisir une discipline…</option>
+                    <option value="Coutellerie sur mesure">Coutellerie sur mesure (dès 240 €)</option>
+                    <option value="Ferronnerie d'art & Mobilier">Ferronnerie d'art &amp; Mobilier (sur devis)</option>
+                    <option value="Stage d'initiation à la forge">Stage d'initiation à la forge (190 € / journée)</option>
+                  </select>
+                </div>
+                <p class="field-error" id="error-projet" role="alert" aria-live="polite"></p>
+              </div>
+
+              <div class="form-field">
+                <label for="message">Message <span class="req" aria-hidden="true">*</span></label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="5"
+                  placeholder="Précisez l'usage souhaité, des dimensions approximatives ou vos disponibilités pour un stage…"
+                  required
+                ></textarea>
+                <p class="field-error" id="error-message" role="alert" aria-live="polite"></p>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary btn-lg">
+                  Envoyer la demande
+                </button>
+                <p class="form-legal">
+                  Réponse personnelle par Julien Moreau sous 48 h ouvrées.
+                </p>
+              </div>
+            </form>
+
+            <!-- Confirmation après validation JS -->
+            <div class="form-confirmation" id="form-confirmation" hidden aria-live="polite">
+              <p class="eyebrow">Message envoyé</p>
+              <h3 class="confirmation-title">Votre demande a bien été transmise.</h3>
+              <p class="confirmation-text" id="confirmation-text"></p>
+              <button type="button" class="btn btn-secondary" id="reset-form-btn">
+                Écrire un autre message
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       7. FOOTER SOBRE
+       ===================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#accueil" class="footer-logo">HAMONITE</a>
+        <span class="footer-tagline">Coutellerie &amp; Ferronnerie d'Art — Annecy</span>
+      </div>
+
+      <nav class="footer-nav" aria-label="Liens rapides pied de page">
+        <a href="#savoir-faire">Savoir-faire</a>
+        <a href="#realisations">Réalisations</a>
+        <a href="#atelier">L'Atelier</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <p class="footer-legal">
+        © 2026 Hamonite · Site vitrine de démonstration
+      </p>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       LIGHTBOX GALERIE
+       ===================================================================== -->
+  <div
+    class="lightbox"
+    id="lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="lightbox-title"
+    aria-hidden="true"
+    hidden
+  >
+    <div class="lightbox-backdrop" data-close-lightbox></div>
+
+    <div class="lightbox-dialog" role="document">
+      <button
+        type="button"
+        class="lightbox-close"
+        id="lightbox-close"
+        aria-label="Fermer l'aperçu (touche Échap)"
+      >
+        <span aria-hidden="true">×</span>
+      </button>
+
+      <button
+        type="button"
+        class="lightbox-nav lightbox-prev"
+        id="lightbox-prev"
+        aria-label="Pièce précédente"
+      >
+        <span aria-hidden="true">‹</span>
+      </button>
+
+      <figure class="lightbox-figure">
+        <div class="lightbox-img-stage">
+          <img src="" alt="" id="lightbox-img">
+        </div>
+        <figcaption class="lightbox-meta">
+          <div class="lightbox-meta-top">
+            <h3 class="lightbox-title" id="lightbox-title"></h3>
+            <span class="lightbox-counter" id="lightbox-counter"></span>
+          </div>
+          <p class="lightbox-caption" id="lightbox-caption"></p>
+        </figcaption>
+      </figure>
+
+      <button
+        type="button"
+        class="lightbox-nav lightbox-next"
+        id="lightbox-next"
+        aria-label="Pièce suivante"
+      >
+        <span aria-hidden="true">›</span>
+      </button>
+    </div>
+  </div>
+
+  <script src="./script.js" defer></script>
+</body>
+</html>
